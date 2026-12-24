@@ -19,6 +19,15 @@ const ROLES = {
   'Data Analyst': ['SQL', 'Excel', 'Python', 'Power BI', 'Statistics', 'Pandas'],
   'Machine Learning Engineer': ['Python', 'Machine Learning', 'Deep Learning', 'NumPy', 'Pandas', 'scikit-learn', 'TensorFlow', 'PyTorch'],
   'Cloud / DevOps Engineer': ['AWS', 'Docker', 'Git', 'Python'],
+  'Web Developer': ['HTML', 'CSS', 'JavaScript', 'Git'],
+    'Web Developer': ['HTML', 'CSS', 'JavaScript', 'Git'],
+  'MERN Stack Developer': ['MongoDB', 'Express', 'React', 'Node.js', 'JavaScript'],
+  'React Developer': ['React', 'JavaScript', 'HTML', 'CSS', 'REST APIs'],
+  'Data Scientist': ['Python', 'Statistics', 'Machine Learning', 'Pandas', 'NumPy', 'SQL'],
+  'AI Engineer': ['Python', 'Deep Learning', 'TensorFlow', 'PyTorch', 'REST APIs', 'Docker'],
+  'Business Analyst': ['Excel', 'SQL', 'Power BI', 'Statistics'],
+  'Database Developer': ['SQL', 'MongoDB', 'Python', 'Git'],
+  'Software Engineer': ['Java', 'C++', 'Python', 'SQL', 'Git'],
 };
 
 const findSkills = (text) => Object.keys(SKILLS).filter((skill) =>
